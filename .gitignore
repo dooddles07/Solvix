@@ -10,3 +10,9 @@ npm-debug.log*
 .vercel
 next-env.d.ts
 tsconfig.tsbuildinfo
+
+# Browser-testing artifacts
+.playwright-mcp
+*.png
+!public/*.png
+!image/*.png
