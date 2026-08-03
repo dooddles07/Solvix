@@ -1,0 +1,118 @@
+- generic [ref=f7e2]:
+  - complementary [ref=f7e3]:
+    - link "Solvix home" [ref=f7e5] [cursor=pointer]:
+      - /url: /
+      - generic [ref=f7e6]: solvix
+    - navigation "Console" [ref=f7e8]:
+      - link "Conversations" [ref=f7e9] [cursor=pointer]:
+        - /url: /app/inbox
+      - link "How it's doing" [ref=f7e14] [cursor=pointer]:
+        - /url: /app/analytics
+      - link "Your documents" [ref=f7e18] [cursor=pointer]:
+        - /url: /app/knowledge
+      - link "Assistants" [ref=f7e24] [cursor=pointer]:
+        - /url: /app/agents
+      - link "Its instructions" [ref=f7e29] [cursor=pointer]:
+        - /url: /app/prompts
+    - link "back to site" [ref=f7e35] [cursor=pointer]:
+      - /url: /
+  - generic [ref=f7e38]:
+    - banner [ref=f7e39]:
+      - generic [ref=f7e40]:
+        - heading "Your documents" [level=1] [ref=f7e41]
+        - paragraph [ref=f7e42]: What the AI is allowed to read when it answers a customer
+      - generic [ref=f7e43]:
+        - generic [ref=f7e44]:
+          - term [ref=f7e45]: waiting
+          - definition [ref=f7e46]: "3"
+        - generic [ref=f7e47]:
+          - term [ref=f7e48]: replies in
+          - definition [ref=f7e49]: 1.02s
+        - generic [ref=f7e50]: running
+    - main [ref=f7e53]:
+      - generic [ref=f7e54]:
+        - generic [ref=f7e57]:
+          - generic [ref=f7e62]:
+            - paragraph [ref=f7e63]: Drop a file here, or pick one
+            - paragraph [ref=f7e64]: PDFs, Word files, Markdown and Notion exports. It gets read, cut into passages and made searchable — usually in seconds.
+          - button "Choose a file" [ref=f7e65] [cursor=pointer]
+          - button "Choose File" [ref=f7e66]
+        - generic [ref=f7e67]:
+          - generic [ref=f7e68]:
+            - heading "Your documents" [level=2] [ref=f7e69]
+            - generic [ref=f7e70]:
+              - generic [ref=f7e71]: 8 files
+              - generic [ref=f7e72]: 2 need attention
+          - table [ref=f7e74]:
+            - rowgroup [ref=f7e75]:
+              - row [ref=f7e76]:
+                - columnheader "File" [ref=f7e77]
+                - columnheader "Type" [ref=f7e78]
+                - columnheader "Passages" [ref=f7e79]
+                - columnheader "Used" [ref=f7e80]
+                - columnheader "Updated" [ref=f7e81]
+                - columnheader "Status" [ref=f7e82]
+            - rowgroup [ref=f7e83]:
+              - row [ref=f7e84]:
+                - cell "Returns-Policy-2026.pdf Return window contradicts Warranty-Terms.docx" [ref=f7e85]:
+                  - generic [ref=f7e86]: Returns-Policy-2026.pdf
+                  - paragraph [ref=f7e91]: Return window contradicts Warranty-Terms.docx
+                - cell "PDF" [ref=f7e92]
+                - cell "38" [ref=f7e93]
+                - cell "21%" [ref=f7e94]
+                - cell "3h" [ref=f7e95]
+                - cell [ref=f7e96]
+              - row [ref=f7e100]:
+                - cell "Warranty-Terms.docx States 14-day window; policy PDF states 30" [ref=f7e101]:
+                  - generic [ref=f7e102]: Warranty-Terms.docx
+                  - paragraph [ref=f7e107]: States 14-day window; policy PDF states 30
+                - cell "DOCX" [ref=f7e108]
+                - cell "12" [ref=f7e109]
+                - cell "8%" [ref=f7e110]
+                - cell "1d" [ref=f7e111]
+                - cell [ref=f7e112]
+              - row [ref=f7e116]:
+                - cell "Hardware-Troubleshooting.pdf" [ref=f7e117]
+                - cell "PDF" [ref=f7e123]
+                - cell "121" [ref=f7e124]
+                - cell "17%" [ref=f7e125]
+                - cell "1h" [ref=f7e126]
+                - cell [ref=f7e127]
+              - row [ref=f7e131]:
+                - cell "support-faq.md" [ref=f7e132]
+                - cell "Markdown" [ref=f7e137]
+                - cell "22" [ref=f7e138]
+                - cell "30%" [ref=f7e139]
+                - cell "12m" [ref=f7e140]
+                - cell [ref=f7e141]
+              - row [ref=f7e145]:
+                - cell "Shipping-Matrix.md" [ref=f7e146]
+                - cell "Markdown" [ref=f7e151]
+                - cell "9" [ref=f7e152]
+                - cell "14%" [ref=f7e153]
+                - cell "12m" [ref=f7e154]
+                - cell [ref=f7e155]
+              - row [ref=f7e159]:
+                - cell "Playbooks / Tier 2 escalation Source page edited 3d ago, not re-indexed" [ref=f7e160]:
+                  - generic [ref=f7e161]: Playbooks / Tier 2 escalation
+                  - paragraph [ref=f7e165]: Source page edited 3d ago, not re-indexed
+                - cell "Notion export" [ref=f7e166]
+                - cell "44" [ref=f7e167]
+                - cell "5%" [ref=f7e168]
+                - cell "2d" [ref=f7e169]
+                - cell [ref=f7e170]
+              - row [ref=f7e175]:
+                - cell "Product-Spec-Arc.docx" [ref=f7e176]
+                - cell "DOCX" [ref=f7e182]
+                - cell "27" [ref=f7e183]
+                - cell "12%" [ref=f7e184]
+                - cell "12h" [ref=f7e185]
+                - cell [ref=f7e186]
+              - row [ref=f7e190]:
+                - cell "Care-Plus-Terms.pdf" [ref=f7e191]
+                - cell "PDF" [ref=f7e197]
+                - cell "19" [ref=f7e198]
+                - cell "9%" [ref=f7e199]
+                - cell "7h" [ref=f7e200]
+                - cell [ref=f7e201]
+          - paragraph [ref=f7e205]: “Used” is how often a file actually helped answer something this week. A file at 0% is either wrong, out of date, or nobody asks about it.

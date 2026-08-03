@@ -1,0 +1,166 @@
+- generic [ref=e2]:
+  - complementary [ref=e3]:
+    - link "Solvix home" [ref=e5] [cursor=pointer]:
+      - /url: /
+      - generic [ref=e6]: solvix
+    - navigation "Console" [ref=e8]:
+      - link "Conversations" [ref=e9] [cursor=pointer]:
+        - /url: /app/inbox
+      - link "How it's doing" [ref=e15] [cursor=pointer]:
+        - /url: /app/analytics
+      - link "Your documents" [ref=e19] [cursor=pointer]:
+        - /url: /app/knowledge
+      - link "Assistants" [ref=e24] [cursor=pointer]:
+        - /url: /app/agents
+      - link "Its instructions" [ref=e29] [cursor=pointer]:
+        - /url: /app/prompts
+    - link "back to site" [ref=e35] [cursor=pointer]:
+      - /url: /
+  - generic [ref=e38]:
+    - banner [ref=e39]:
+      - generic [ref=e40]:
+        - heading "Conversations" [level=1] [ref=e41]
+        - paragraph [ref=e42]: Every chat from all four channels, and what the AI checked before replying
+      - generic [ref=e43]:
+        - generic [ref=e44]:
+          - term [ref=e45]: waiting
+          - definition [ref=e46]: "3"
+        - generic [ref=e47]:
+          - term [ref=e48]: replies in
+          - definition [ref=e49]: 1.02s
+        - generic [ref=e50]: running
+    - main [ref=e53]:
+      - generic [ref=e54]:
+        - generic [ref=e55]:
+          - generic [ref=e56]:
+            - generic [ref=e57]: 6 conversations
+            - generic [ref=e58]: 1 waiting
+          - list [ref=e59]:
+            - listitem [ref=e60]:
+              - button "M. Okafor 2m hey — ordered the Arc over-ears last Thursday, still nothing? AI is handling it" [ref=e61] [cursor=pointer]:
+                - generic [ref=e63]:
+                  - generic [ref=e66]: M. Okafor
+                  - generic [ref=e68]: 2m
+                - paragraph [ref=e69]: hey — ordered the Arc over-ears last Thursday, still nothing?
+                - generic [ref=e70]: AI is handling it
+            - listitem [ref=e73]:
+              - button "Priya Raman 14m We opened the box to check the colour and would like to return… Waiting for a person" [ref=e74] [cursor=pointer]:
+                - generic [ref=e75]:
+                  - generic [ref=e79]: Priya Raman
+                  - generic [ref=e81]: 14m
+                - paragraph [ref=e82]: We opened the box to check the colour and would like to return…
+                - generic [ref=e83]: Waiting for a person
+            - listitem [ref=e86]:
+              - button "Dana Whitfield 26m Do you ship to Norway and what does duty look like? Sorted" [ref=e87] [cursor=pointer]:
+                - generic [ref=e88]:
+                  - generic [ref=e92]: Dana Whitfield
+                  - generic [ref=e93]: 26m
+                - paragraph [ref=e94]: Do you ship to Norway and what does duty look like?
+                - generic [ref=e95]: Sorted
+            - listitem [ref=e98]:
+              - button "Tomás Alvarez 48m left side keeps dropping out after ~20 min, both on the cable and BT A person replied" [ref=e99] [cursor=pointer]:
+                - generic [ref=e100]:
+                  - generic [ref=e103]: Tomás Alvarez
+                  - generic [ref=e104]: 48m
+                - paragraph [ref=e105]: left side keeps dropping out after ~20 min, both on the cable and BT
+                - generic [ref=e106]: A person replied
+            - listitem [ref=e109]:
+              - button "Helena Voss 1h We'd need 40 units for a team rollout in September… AI is handling it" [ref=e110] [cursor=pointer]:
+                - generic [ref=e111]:
+                  - generic [ref=e115]: Helena Voss
+                  - generic [ref=e116]: 1h
+                - paragraph [ref=e117]: We'd need 40 units for a team rollout in September…
+                - generic [ref=e118]: AI is handling it
+            - listitem [ref=e121]:
+              - button "Ade Balogun 2h I want to cancel Care Plus before it renews Sorted" [ref=e122] [cursor=pointer]:
+                - generic [ref=e123]:
+                  - generic [ref=e127]: Ade Balogun
+                  - generic [ref=e128]: 2h
+                - paragraph [ref=e129]: I want to cancel Care Plus before it renews
+                - generic [ref=e130]: Sorted
+        - generic [ref=e133]:
+          - generic [ref=e134]:
+            - generic [ref=e135]:
+              - paragraph [ref=e136]: Where is order LA-48127?
+              - paragraph [ref=e137]: M. Okafor · WhatsApp · plus
+            - button "take over" [ref=e138] [cursor=pointer]
+          - generic [ref=e145]:
+            - generic [ref=e147]:
+              - paragraph [ref=e148]: hey — ordered the Arc over-ears last Thursday, still nothing? order LA-48127
+              - paragraph [ref=e149]: 09:38
+            - 'button "search_crm query: +44 7700 900112 148ms" [ref=e151] [cursor=pointer]':
+              - generic [ref=e153]: search_crm
+              - generic [ref=e154]: "query: +44 7700 900112"
+              - generic [ref=e155]: 148ms
+            - 'button "get_order order_id: LA-48127 212ms" [ref=e157] [cursor=pointer]':
+              - generic [ref=e159]: get_order
+              - generic [ref=e160]: "order_id: LA-48127"
+              - generic [ref=e161]: 212ms
+            - generic [ref=e162]:
+              - generic [ref=e163]:
+                - generic [ref=e167]: Order Lookup
+                - generic [ref=e168]: 09:38
+              - paragraph [ref=e169]: It's moving — DHL picked it up Friday and it's currently in transit, due Wednesday 5 Aug. Tracking is JD0142339911. The delay was a one-day hold at the Coventry hub, nothing wrong with the order itself.
+              - generic [ref=e170]:
+                - generic [ref=e171]: how sure
+                - generic [ref=e174]: "0.94"
+            - generic [ref=e176]:
+              - paragraph [ref=e177]: ok great. can I change the delivery address?
+              - paragraph [ref=e178]: 09:40
+            - generic [ref=e179]:
+              - generic [ref=e180]:
+                - generic [ref=e184]: Order Lookup
+                - generic [ref=e185]: 09:40
+              - paragraph [ref=e186]: Once a parcel is in transit DHL only allows a redirect through their own portal — I can't change it from our side. Want me to send you the redirect link for JD0142339911?
+              - generic [ref=e187]:
+                - generic [ref=e188]: how sure
+                - generic [ref=e191]: "0.71"
+          - generic [ref=e193]:
+            - generic [ref=e194]: Send a message as the customer
+            - generic "Sending as the customer" [ref=e195]
+            - textbox "Send a message as the customer" [ref=e198]:
+              - /placeholder: Type as the customer and let the AI answer…
+            - button "Send" [disabled] [ref=e199] [cursor=pointer]
+        - complementary [ref=e202]:
+          - generic [ref=e203]:
+            - heading "Customer" [level=2] [ref=e204]
+            - generic [ref=e205]:
+              - generic [ref=e206]:
+                - generic [ref=e207]: name
+                - generic [ref=e208]: M. Okafor
+              - generic [ref=e209]:
+                - generic [ref=e210]: reached us on
+                - generic [ref=e211]: WhatsApp
+              - generic [ref=e212]:
+                - generic [ref=e213]: contact
+                - generic [ref=e214]: +44 7700 900112
+              - generic [ref=e215]:
+                - generic [ref=e216]: plan
+                - generic [ref=e217]: plus
+              - generic [ref=e218]:
+                - generic [ref=e219]: spent so far
+                - generic [ref=e220]: $842.50
+          - generic [ref=e221]:
+            - heading "Orders" [level=2] [ref=e222]
+            - generic [ref=e223]:
+              - generic [ref=e224]:
+                - generic [ref=e225]: LA-48127
+                - generic [ref=e226]: In transit · $249.00
+              - generic [ref=e227]:
+                - generic [ref=e228]: LA-44902
+                - generic [ref=e229]: Delivered · $89.00
+          - generic [ref=e230]:
+            - heading "Subscription" [level=2] [ref=e231]
+            - generic [ref=e232]:
+              - generic [ref=e233]:
+                - generic [ref=e234]: plan
+                - generic [ref=e235]: Care Plus
+              - generic [ref=e236]:
+                - generic [ref=e237]: status
+                - generic [ref=e238]: Active
+              - generic [ref=e239]:
+                - generic [ref=e240]: renews
+                - generic [ref=e241]: 2026-11-14
+          - generic [ref=e242]:
+            - heading "Refunds" [level=2] [ref=e243]
+            - paragraph [ref=e245]: Nothing outstanding

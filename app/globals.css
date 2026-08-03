@@ -1,0 +1,226 @@
+@import "tailwindcss";
+
+/* ============================================================================
+   SOLVIX — "Woven Signal"
+   Palette sampled directly from image/Solvix.png + image/SolvixIcon.png.
+   Measured contrast on --color-ink-900:
+     paper 16.6:1 · muted 5.55:1 · brand-300 8.01:1 · brand-600 3.69:1
+   Rule: brand-600 for strokes/fills/>=24px display only. Small accent text
+   uses brand-300. Never body text on brand-600.
+   ========================================================================== */
+
+@theme {
+  --color-ink-950: #050a18;
+  --color-ink-900: #081028;
+  --color-ink-800: #0d1730;
+  --color-ink-700: #101828;
+  --color-ink-600: #16203c;
+
+  --color-line: #1b2a47;
+  --color-line-soft: #131e35;
+
+  --color-brand-600: #2068e0;
+  --color-brand-500: #2480dc;
+  --color-brand-400: #2898d8;
+  --color-brand-300: #28b8d8;
+
+  --color-paper: #f0f0f8;
+  --color-muted: #7d8ca8;
+  --color-muted-dim: #55637d;
+
+  --color-warn: #e0a020;
+  --color-alert: #e05252;
+  --color-good: #35c98d;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-mono-jb), ui-monospace, "SF Mono", monospace;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --text-display: clamp(2.75rem, 7vw, 5.75rem);
+  --text-title: clamp(1.9rem, 3.6vw, 3.1rem);
+  --text-section: clamp(1.5rem, 2.4vw, 2.1rem);
+}
+
+/* --- base ---------------------------------------------------------------- */
+
+* {
+  border-color: var(--color-line);
+  min-width: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--color-ink-950);
+  color: var(--color-paper);
+  font-family: var(--font-sans);
+  font-feature-settings: "cv11", "ss01";
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+::selection {
+  background: var(--color-brand-600);
+  color: var(--color-paper);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brand-300);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+button,
+a,
+[role="button"],
+summary {
+  cursor: pointer;
+}
+
+/* --- scrollbars ---------------------------------------------------------- */
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-line) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: var(--color-line);
+  border-radius: 99px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: var(--color-ink-600);
+}
+
+/* ============================================================================
+   Component-level primitives shared across the system
+   ========================================================================== */
+
+/* Mono micro-label. Field names, IDs, latencies, statuses. */
+@utility label-mono {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 1;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+/* The single decorative gradient in the system. Means "live" — never used
+   on static elements. */
+@utility signal-text {
+  background: linear-gradient(
+    100deg,
+    var(--color-brand-600),
+    var(--color-brand-300)
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Hairline framing: corner ticks instead of a card border. */
+@utility tick-frame {
+  position: relative;
+}
+
+/* Fine grid used behind console surfaces. */
+@utility grid-field {
+  background-image: linear-gradient(
+      to right,
+      var(--color-line-soft) 1px,
+      transparent 1px
+    ),
+    linear-gradient(to bottom, var(--color-line-soft) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+/* --- keyframes ----------------------------------------------------------- */
+
+@keyframes solvix-dash {
+  to {
+    stroke-dashoffset: -1000;
+  }
+}
+
+/* Paired with pathLength={100} so one keyframe works for any path length. */
+@keyframes solvix-thread {
+  from {
+    stroke-dashoffset: 100;
+  }
+  to {
+    stroke-dashoffset: -10;
+  }
+}
+
+@keyframes solvix-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+
+/* Marquee loops a doubled list, so -50% is one full cycle. */
+@keyframes solvix-marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes solvix-caret {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.animate-dash {
+  animation: solvix-dash 3s linear infinite;
+}
+
+.animate-live-pulse {
+  animation: solvix-pulse 1.6s ease-in-out infinite;
+}
+
+.animate-caret {
+  animation: solvix-caret 1s step-end infinite;
+}
+
+/* ============================================================================
+   Reduced motion — global kill switch. Motion components additionally read
+   useMotionSafe() so JS-driven animation stops too, not just CSS.
+   ========================================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

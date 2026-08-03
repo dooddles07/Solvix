@@ -1,0 +1,477 @@
+- generic [active] [ref=f1e1]:
+  - banner [ref=f1e2]:
+    - generic [ref=f1e3]:
+      - link "Solvix home" [ref=f1e4] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f1e5]: solvix
+      - navigation "Primary" [ref=f1e7]:
+        - link "Channels" [ref=f1e8] [cursor=pointer]:
+          - /url: "#channels"
+        - link "What it does" [ref=f1e9] [cursor=pointer]:
+          - /url: "#capabilities"
+        - link "How it works" [ref=f1e10] [cursor=pointer]:
+          - /url: "#retrieval"
+        - link "Assistants" [ref=f1e11] [cursor=pointer]:
+          - /url: "#agents"
+        - link "Pricing" [ref=f1e12] [cursor=pointer]:
+          - /url: "#pricing"
+      - link "Open dashboard" [ref=f1e14] [cursor=pointer]:
+        - /url: /app/inbox
+  - main [ref=f1e18]:
+    - generic [ref=f1e20]:
+      - generic [ref=f1e21]: AI customer support operating system
+      - heading "Reads your docs. Checks your orders. Knows when to stop." [level=1] [ref=f1e25]:
+        - generic [ref=f1e26]:
+          - generic [ref=f1e27]: Reads your docs.
+          - generic [ref=f1e29]: Checks your orders.
+          - generic [ref=f1e31]: Knows when to stop.
+      - paragraph [ref=f1e33]: Solvix answers your customers on web chat, email, WhatsApp and Messenger. It only uses your own help documents and your own order data — and when it isn't sure, it stops and passes the chat to someone on your team instead of guessing.
+      - generic [ref=f1e34]:
+        - link "Open the dashboard" [ref=f1e35] [cursor=pointer]:
+          - /url: /app/inbox
+        - link "Ask it something" [ref=f1e38] [cursor=pointer]:
+          - /url: "#demo"
+        - generic [ref=f1e39]: free to try · nothing to sign up for
+      - generic [ref=f1e40]:
+        - generic [ref=f1e41]:
+          - generic [ref=f1e42]: Customer messages answered so far
+          - generic [ref=f1e43]: 4,192,806
+        - img "Messages from web chat, email, WhatsApp and Messenger all arrive at Solvix. It answers 82.4 percent of them and passes the other 17.6 percent to a person." [ref=f1e46]:
+          - generic [ref=f1e47]: WEB CHAT
+          - generic [ref=f1e54]: EMAIL
+          - generic [ref=f1e62]: WHATSAPP
+          - generic [ref=f1e70]: MESSENGER
+          - generic [ref=f1e79]: SOLVIX
+          - generic [ref=f1e90]: SOLVED BY AI
+          - generic [ref=f1e91]: SENT TO A PERSON
+          - generic [ref=f1e92]: 17.6%
+          - generic [ref=f1e93]: 82.4%
+    - generic [ref=f1e95]:
+      - generic [ref=f1e97]:
+        - generic [ref=f1e98]: "01"
+        - generic [ref=f1e99]: Channels
+      - generic [ref=f1e101]:
+        - heading "Four front doors, one conversation." [level=2] [ref=f1e103]
+        - paragraph [ref=f1e105]: A WhatsApp message looks nothing like an email. Solvix tidies all four into the same shape first, so everything after it works the same way.
+      - generic [ref=f1e107]:
+        - tablist "Channels" [ref=f1e108]:
+          - tab "Web chat" [selected] [ref=f1e109] [cursor=pointer]
+          - tab "Email" [ref=f1e114] [cursor=pointer]
+          - tab "WhatsApp" [ref=f1e118] [cursor=pointer]
+          - tab "Messenger" [ref=f1e121] [cursor=pointer]
+        - generic [ref=f1e124]:
+          - generic [ref=f1e125]:
+            - generic [ref=f1e126]:
+              - generic [ref=f1e127]: What arrives
+              - generic [ref=f1e128]: 180ms
+            - generic [ref=f1e129]: "{ \"session\": \"4f21c9\", \"text\": \"Do you ship to Norway?\", \"page\": \"/products/arc\", \"cart_value\": 249.00, \"referrer\": \"google/organic\" }"
+            - paragraph [ref=f1e130]: Chat bubble on your site
+          - generic [ref=f1e131]: adapter
+          - generic [ref=f1e134]:
+            - generic [ref=f1e135]:
+              - generic [ref=f1e136]: What Solvix sees
+              - generic [ref=f1e137]: always the same
+            - generic [ref=f1e138]: Conversation came in on WhatsApp customer M. Okafor been with us since March 2024 spent so far $842.50 past chats 6 paid extras Care Plus, pay by invoice asking about where their order is
+            - paragraph [ref=f1e139]: Same record every time, whichever app the message came from. Adding a fifth channel later is a small job, not a rebuild.
+    - generic [ref=f1e141]:
+      - generic [ref=f1e143]:
+        - generic [ref=f1e144]: "02"
+        - generic [ref=f1e145]: What it does
+      - generic [ref=f1e147]:
+        - heading "Six jobs, and receipts for each one." [level=2] [ref=f1e149]
+        - paragraph [ref=f1e151]: Open any row to see what it actually looked up, what came back, and how sure it was.
+      - generic [ref=f1e153]:
+        - generic [ref=f1e154]:
+          - button "01 Answers questions" [expanded] [ref=f1e155] [cursor=pointer]:
+            - generic [ref=f1e156]: "01"
+            - generic [ref=f1e157]: Answers questions
+          - generic [ref=f1e162]:
+            - paragraph [ref=f1e163]: It searches your help documents before it writes anything. If the answer isn't in there, it says so — rather than writing something that sounds right.
+            - generic [ref=f1e164]:
+              - generic [ref=f1e165]: searched your documents
+              - generic [ref=f1e166]:
+                - generic [ref=f1e167]:
+                  - term [ref=f1e168]: Shipping-Matrix.md
+                  - definition [ref=f1e169]: 93% match
+                - generic [ref=f1e170]:
+                  - term [ref=f1e171]: Returns-Policy-2026.pdf p.2
+                  - definition [ref=f1e172]: 89% match
+                - generic [ref=f1e173]:
+                  - term [ref=f1e174]: support-faq.md
+                  - definition [ref=f1e175]: 67% match
+                - generic [ref=f1e176]:
+                  - term [ref=f1e177]: Warranty-Terms.docx
+                  - definition [ref=f1e178]: not close enough
+        - button "02 Looks up orders" [ref=f1e180] [cursor=pointer]:
+          - generic [ref=f1e181]: "02"
+          - generic [ref=f1e182]: Looks up orders
+        - button "03 Checks subscriptions" [ref=f1e187] [cursor=pointer]:
+          - generic [ref=f1e188]: "03"
+          - generic [ref=f1e189]: Checks subscriptions
+        - button "04 Tracks refund status" [ref=f1e194] [cursor=pointer]:
+          - generic [ref=f1e195]: "04"
+          - generic [ref=f1e196]: Tracks refund status
+        - button "05 Escalates to humans" [ref=f1e201] [cursor=pointer]:
+          - generic [ref=f1e202]: "05"
+          - generic [ref=f1e203]: Escalates to humans
+        - button "06 Writes the reply" [ref=f1e208] [cursor=pointer]:
+          - generic [ref=f1e209]: "06"
+          - generic [ref=f1e210]: Writes the reply
+    - generic [ref=f1e217]:
+      - generic [ref=f1e218]:
+        - generic [ref=f1e219]: "03"
+        - generic [ref=f1e220]: How it finds an answer
+        - generic [ref=f1e222]: 01 / 7
+      - heading "Nothing is answered from memory." [level=2] [ref=f1e223]
+      - list [ref=f1e224]:
+        - listitem [ref=f1e225]:
+          - button "Documents" [ref=f1e226] [cursor=pointer]
+        - listitem [ref=f1e228]:
+          - button "Chunking" [ref=f1e229] [cursor=pointer]
+        - listitem [ref=f1e231]:
+          - button "Embedding" [ref=f1e232] [cursor=pointer]
+        - listitem [ref=f1e234]:
+          - button "Vector database" [ref=f1e235] [cursor=pointer]
+        - listitem [ref=f1e237]:
+          - button "Retriever" [ref=f1e238] [cursor=pointer]
+        - listitem [ref=f1e240]:
+          - button "LLM" [ref=f1e241] [cursor=pointer]
+        - listitem [ref=f1e243]:
+          - button "Answer" [ref=f1e244] [cursor=pointer]
+      - generic [ref=f1e245]:
+        - generic [ref=f1e246]: Documents
+        - generic [ref=f1e247]: your files, as they are
+      - generic [ref=f1e250]:
+        - paragraph [ref=f1e251]: Upload whatever you already have. PDFs, Word files, Markdown and Notion pages go in exactly as they are — no tidying up first.
+        - list [ref=f1e252]:
+          - listitem [ref=f1e253]:
+            - generic [ref=f1e254]: Returns-Policy-2026.pdf
+            - generic [ref=f1e255]: PDF · 412 KB
+          - listitem [ref=f1e256]:
+            - generic [ref=f1e257]: Warranty-Terms.docx
+            - generic [ref=f1e258]: DOCX · 96 KB
+          - listitem [ref=f1e259]:
+            - generic [ref=f1e260]: support-faq.md
+            - generic [ref=f1e261]: MD · 34 KB
+          - listitem [ref=f1e262]:
+            - generic [ref=f1e263]: Playbooks / Tier 2
+            - generic [ref=f1e264]: NOTION · 288 KB
+      - paragraph [ref=f1e265]: keep scrolling to follow the steps
+    - generic [ref=f1e267]:
+      - generic [ref=f1e269]:
+        - generic [ref=f1e270]: "04"
+        - generic [ref=f1e271]: Assistants
+      - generic [ref=f1e273]:
+        - heading "Five assistants, each allowed to do different things." [level=2] [ref=f1e275]
+        - paragraph [ref=f1e277]: The refunds assistant can work out what a customer is owed, but a person still has to approve the money. That line is set by you, not by the AI.
+      - generic [ref=f1e279]:
+        - list [ref=f1e280]:
+          - listitem [ref=f1e281]:
+            - button "01 Customer Support First to reply Replies on its own" [pressed] [ref=f1e282] [cursor=pointer]:
+              - generic [ref=f1e284]: "01"
+              - generic [ref=f1e285]:
+                - generic [ref=f1e286]: Customer Support
+                - generic [ref=f1e287]: First to reply
+              - generic "Replies on its own" [ref=f1e288]
+          - listitem [ref=f1e289]:
+            - button "02 Refund Processor Money matters Needs your approval" [ref=f1e290] [cursor=pointer]:
+              - generic [ref=f1e291]: "02"
+              - generic [ref=f1e292]:
+                - generic [ref=f1e293]: Refund Processor
+                - generic [ref=f1e294]: Money matters
+              - generic "Needs your approval" [ref=f1e295]
+          - listitem [ref=f1e296]:
+            - button "03 Order Lookup Where's my stuff Replies on its own" [ref=f1e297] [cursor=pointer]:
+              - generic [ref=f1e298]: "03"
+              - generic [ref=f1e299]:
+                - generic [ref=f1e300]: Order Lookup
+                - generic [ref=f1e301]: Where's my stuff
+              - generic "Replies on its own" [ref=f1e302]
+          - listitem [ref=f1e303]:
+            - button "04 Lead Qualification Spots a sale Can take action" [ref=f1e304] [cursor=pointer]:
+              - generic [ref=f1e305]: "04"
+              - generic [ref=f1e306]:
+                - generic [ref=f1e307]: Lead Qualification
+                - generic [ref=f1e308]: Spots a sale
+              - generic "Can take action" [ref=f1e309]
+          - listitem [ref=f1e310]:
+            - button "05 Knowledge Curator Tidies up overnight Needs your approval" [ref=f1e311] [cursor=pointer]:
+              - generic [ref=f1e312]: "05"
+              - generic [ref=f1e313]:
+                - generic [ref=f1e314]: Knowledge Curator
+                - generic [ref=f1e315]: Tidies up overnight
+              - generic "Needs your approval" [ref=f1e316]
+        - generic [ref=f1e318]:
+          - generic [ref=f1e319]:
+            - heading "Customer Support" [level=3] [ref=f1e320]
+            - generic [ref=f1e321]: Replies on its own
+            - generic [ref=f1e322]: llama-3.3-70b
+          - paragraph [ref=f1e323]: Picks up every message, wherever it came from. Looks the answer up in your help documents, and passes on anything it can't finish itself.
+          - generic [ref=f1e324]:
+            - text: Allowed to use
+            - generic [ref=f1e325]:
+              - generic [ref=f1e326]: Search Docs
+              - generic [ref=f1e327]: Search CRM
+              - generic [ref=f1e328]: Get Order
+              - generic [ref=f1e329]: Send Email
+              - generic [ref=f1e330]: nothing else
+          - generic [ref=f1e331]:
+            - generic [ref=f1e332]:
+              - term [ref=f1e333]: Chats today
+              - definition [ref=f1e334]: 4,820
+            - generic [ref=f1e335]:
+              - term [ref=f1e336]: Got it right
+              - definition [ref=f1e337]: 91.3%
+            - generic [ref=f1e338]:
+              - term [ref=f1e339]: Reply speed
+              - definition [ref=f1e340]: 1.24s
+            - generic [ref=f1e341]:
+              - term [ref=f1e342]: Needed help
+              - definition [ref=f1e343]: 8.7%
+          - paragraph [ref=f1e344]: passes work to refunds · orders · human
+    - generic [ref=f1e346]:
+      - generic [ref=f1e348]:
+        - generic [ref=f1e349]: "05"
+        - generic [ref=f1e350]: What it can look up
+      - generic [ref=f1e352]:
+        - heading "Eight things it can check for itself." [level=2] [ref=f1e354]
+        - paragraph [ref=f1e356]: Anything it tells a customer about an order, invoice or account comes from one of these. It never fills in the details from memory.
+      - generic [ref=f1e358]:
+        - generic [ref=f1e360]:
+          - button "get_order 212ms" [ref=f1e361] [cursor=pointer]:
+            - generic [ref=f1e362]: get_order
+            - generic [ref=f1e363]: 212ms
+          - button "search_crm 148ms" [ref=f1e364] [cursor=pointer]:
+            - generic [ref=f1e365]: search_crm
+            - generic [ref=f1e366]: 148ms
+          - button "create_ticket 190ms" [ref=f1e367] [cursor=pointer]:
+            - generic [ref=f1e368]: create_ticket
+            - generic [ref=f1e369]: 190ms
+          - button "send_email 96ms" [ref=f1e370] [cursor=pointer]:
+            - generic [ref=f1e371]: send_email
+            - generic [ref=f1e372]: 96ms
+          - button "search_docs 74ms" [ref=f1e373] [cursor=pointer]:
+            - generic [ref=f1e374]: search_docs
+            - generic [ref=f1e375]: 74ms
+          - button "check_invoice 168ms" [ref=f1e376] [cursor=pointer]:
+            - generic [ref=f1e377]: check_invoice
+            - generic [ref=f1e378]: 168ms
+          - button "schedule_meeting 244ms" [ref=f1e379] [cursor=pointer]:
+            - generic [ref=f1e380]: schedule_meeting
+            - generic [ref=f1e381]: 244ms
+          - button "generate_quote 205ms" [ref=f1e382] [cursor=pointer]:
+            - generic [ref=f1e383]: generate_quote
+            - generic [ref=f1e384]: 205ms
+          - button "get_order 212ms" [ref=f1e385] [cursor=pointer]:
+            - generic [ref=f1e386]: get_order
+            - generic [ref=f1e387]: 212ms
+          - button "search_crm 148ms" [ref=f1e388] [cursor=pointer]:
+            - generic [ref=f1e389]: search_crm
+            - generic [ref=f1e390]: 148ms
+          - button "create_ticket 190ms" [ref=f1e391] [cursor=pointer]:
+            - generic [ref=f1e392]: create_ticket
+            - generic [ref=f1e393]: 190ms
+          - button "send_email 96ms" [ref=f1e394] [cursor=pointer]:
+            - generic [ref=f1e395]: send_email
+            - generic [ref=f1e396]: 96ms
+          - button "search_docs 74ms" [ref=f1e397] [cursor=pointer]:
+            - generic [ref=f1e398]: search_docs
+            - generic [ref=f1e399]: 74ms
+          - button "check_invoice 168ms" [ref=f1e400] [cursor=pointer]:
+            - generic [ref=f1e401]: check_invoice
+            - generic [ref=f1e402]: 168ms
+          - button "schedule_meeting 244ms" [ref=f1e403] [cursor=pointer]:
+            - generic [ref=f1e404]: schedule_meeting
+            - generic [ref=f1e405]: 244ms
+          - button "generate_quote 205ms" [ref=f1e406] [cursor=pointer]:
+            - generic [ref=f1e407]: generate_quote
+            - generic [ref=f1e408]: 205ms
+        - paragraph [ref=f1e409]: pick one to see what it sends and gets back
+    - generic [ref=f1e411]:
+      - generic [ref=f1e413]:
+        - generic [ref=f1e414]: "06"
+        - generic [ref=f1e415]: Try it
+      - generic [ref=f1e417]:
+        - heading "Ask it something." [level=2] [ref=f1e419]
+        - paragraph [ref=f1e421]: This is the real chat window, not a video. Ask about an order, a refund or a broken product and watch what it checks before it answers.
+      - generic [ref=f1e423]:
+        - generic [ref=f1e424]:
+          - generic [ref=f1e425]: Solvix · web chat
+          - generic [ref=f1e428]: ready
+        - paragraph [ref=f1e432]: Ask about an order, a refund, a subscription or something broken. Watch what it checks first — and how sure it ends up.
+        - generic [ref=f1e433]:
+          - generic [ref=f1e434]:
+            - button "Where is my order LA-48127?" [ref=f1e435] [cursor=pointer]
+            - button "Can I return the headphones? I already opened the box." [ref=f1e436] [cursor=pointer]
+            - button "I want to cancel Care Plus before it renews." [ref=f1e437] [cursor=pointer]
+            - button "The left earcup keeps cutting out after 20 minutes." [ref=f1e438] [cursor=pointer]
+          - generic [ref=f1e439]:
+            - generic [ref=f1e440]: Message Solvix
+            - textbox "Message Solvix" [ref=f1e441]:
+              - /placeholder: Ask Solvix something…
+            - button "Send message" [disabled] [ref=f1e442] [cursor=pointer]
+    - generic [ref=f1e446]:
+      - generic [ref=f1e448]:
+        - generic [ref=f1e449]: "07"
+        - generic [ref=f1e450]: Your dashboard
+      - generic [ref=f1e452]:
+        - heading "Everything it did, in one place." [level=2] [ref=f1e454]
+        - paragraph [ref=f1e456]: Read any conversation, see how it's performing, step in whenever you want, and change how it talks.
+      - generic [ref=f1e458]:
+        - link [ref=f1e460] [cursor=pointer]:
+          - /url: /app/inbox
+          - generic [ref=f1e461]:
+            - heading "Conversations" [level=3] [ref=f1e462]
+            - paragraph [ref=f1e463]: Every chat from all four channels, and what it checked before replying.
+        - link [ref=f1e467] [cursor=pointer]:
+          - /url: /app/analytics
+          - generic [ref=f1e468]:
+            - heading "How it's doing" [level=3] [ref=f1e469]
+            - paragraph [ref=f1e470]: How many it handled, how fast, and how often it needed help.
+        - link [ref=f1e474] [cursor=pointer]:
+          - /url: /app/knowledge
+          - generic [ref=f1e475]:
+            - heading "Your documents" [level=3] [ref=f1e476]
+            - paragraph [ref=f1e477]: Drop in a file and watch it become something the AI can search.
+        - link [ref=f1e481] [cursor=pointer]:
+          - /url: /app/agents
+          - generic [ref=f1e482]:
+            - heading "Assistants" [level=3] [ref=f1e483]
+            - paragraph [ref=f1e484]: What each one is allowed to do, and how well it's doing it.
+        - link [ref=f1e488] [cursor=pointer]:
+          - /url: /app/prompts
+          - generic [ref=f1e489]:
+            - heading "Its instructions" [level=3] [ref=f1e490]
+            - paragraph [ref=f1e491]: Change how it talks, test a new version, roll back if it's worse.
+        - link [ref=f1e495] [cursor=pointer]:
+          - /url: /app/inbox
+          - generic [ref=f1e496]:
+            - heading "Step in anytime" [level=3] [ref=f1e497]
+            - paragraph [ref=f1e498]: Cut the AI off mid-sentence and reply yourself.
+    - generic [ref=f1e502]:
+      - generic [ref=f1e504]:
+        - generic [ref=f1e505]: "08"
+        - generic [ref=f1e506]: Pricing
+      - generic [ref=f1e508]:
+        - heading "Free if you run it yourself." [level=2] [ref=f1e510]
+        - paragraph [ref=f1e512]: You get the whole thing either way. Paid plans exist so you don't have to run the servers — not to unlock features.
+      - generic [ref=f1e514]:
+        - generic [ref=f1e516]:
+          - generic [ref=f1e517]:
+            - generic [ref=f1e518]: Self-hosted
+            - generic [ref=f1e519]: free forever
+          - generic [ref=f1e520]:
+            - generic [ref=f1e521]: $0
+            - generic [ref=f1e522]: forever
+          - paragraph [ref=f1e523]: Copy it, plug in a free AI plan, put it online. No per-person pricing, no usage meter, no sales call.
+          - list [ref=f1e524]:
+            - listitem [ref=f1e525]: All four channels
+            - listitem [ref=f1e528]: All five assistants
+            - listitem [ref=f1e531]: Upload your own documents
+            - listitem [ref=f1e534]: Use your own free AI account
+            - listitem [ref=f1e537]: Community help
+            - listitem [ref=f1e540]: We host the search for you
+            - listitem [ref=f1e542]: Company sign-in and user syncing
+            - listitem [ref=f1e544]: Long-term activity history
+          - link "Deploy it yourself" [ref=f1e546] [cursor=pointer]:
+            - /url: /app/inbox
+        - generic [ref=f1e548]:
+          - generic [ref=f1e549]: Team
+          - generic [ref=f1e551]:
+            - generic [ref=f1e552]: $180
+            - generic [ref=f1e553]: / month
+          - paragraph [ref=f1e554]: We run the servers so you don't have to. For a support team that would rather not think about any of this.
+          - list [ref=f1e555]:
+            - listitem [ref=f1e556]: Everything in Self-hosted
+            - listitem [ref=f1e559]: We host the search for you
+            - listitem [ref=f1e562]: We keep your documents indexed
+            - listitem [ref=f1e565]: 10 people on your team
+            - listitem [ref=f1e568]: Email support, same working day
+            - listitem [ref=f1e571]: Company sign-in and user syncing
+            - listitem [ref=f1e573]: Choose where your data is stored
+          - link "Start a trial" [ref=f1e575] [cursor=pointer]:
+            - /url: /app/inbox
+        - generic [ref=f1e577]:
+          - generic [ref=f1e578]: Enterprise
+          - generic [ref=f1e580]:
+            - generic [ref=f1e581]: Custom
+            - generic [ref=f1e582]: annual
+          - paragraph [ref=f1e583]: For teams with legal and compliance to answer to. Choose where your data lives, how long it stays, and how much the AI can approve on its own.
+          - list [ref=f1e584]:
+            - listitem [ref=f1e585]: Everything in Team
+            - listitem [ref=f1e588]: Company sign-in and user syncing
+            - listitem [ref=f1e591]: Choose where your data is stored
+            - listitem [ref=f1e594]: Long-term activity history
+            - listitem [ref=f1e597]: A named person you can call
+          - link "Talk to us" [ref=f1e600] [cursor=pointer]:
+            - /url: /app/inbox
+    - generic [ref=f1e602]:
+      - generic [ref=f1e604]:
+        - generic [ref=f1e605]: "09"
+        - generic [ref=f1e606]: Questions
+      - heading "The ones people actually ask." [level=2] [ref=f1e610]
+      - generic [ref=f1e612]:
+        - group [ref=f1e613]:
+          - generic "What does it cost to run?" [ref=f1e614] [cursor=pointer]
+        - group [ref=f1e619]:
+          - generic "What happens when it gets something wrong?" [ref=f1e620] [cursor=pointer]
+        - group [ref=f1e625]:
+          - generic "Will it invent order numbers or prices?" [ref=f1e626] [cursor=pointer]
+        - group [ref=f1e631]:
+          - generic "What if two of my documents contradict each other?" [ref=f1e632] [cursor=pointer]
+        - group [ref=f1e637]:
+          - generic "How long does setup take?" [ref=f1e638] [cursor=pointer]
+        - group [ref=f1e643]:
+          - generic "Can I see what it did afterwards?" [ref=f1e644] [cursor=pointer]
+    - generic [ref=f1e650]:
+      - heading "Stop answering the same question." [level=2] [ref=f1e652]
+      - generic [ref=f1e654]:
+        - link "Open the dashboard" [ref=f1e655] [cursor=pointer]:
+          - /url: /app/inbox
+        - link "Ask it something first" [ref=f1e658] [cursor=pointer]:
+          - /url: "#demo"
+  - contentinfo [ref=f1e659]:
+    - generic [ref=f1e660]:
+      - generic [ref=f1e661]:
+        - generic [ref=f1e662]:
+          - generic [ref=f1e663]: solvix
+          - paragraph [ref=f1e665]: Answers your customers using your own help documents and your own order data — and knows when to hand over to a person.
+        - navigation "Product" [ref=f1e666]:
+          - paragraph [ref=f1e667]: Product
+          - list [ref=f1e668]:
+            - listitem [ref=f1e669]:
+              - link "Channels" [ref=f1e670] [cursor=pointer]:
+                - /url: "#channels"
+            - listitem [ref=f1e671]:
+              - link "What it does" [ref=f1e672] [cursor=pointer]:
+                - /url: "#capabilities"
+            - listitem [ref=f1e673]:
+              - link "How it works" [ref=f1e674] [cursor=pointer]:
+                - /url: "#retrieval"
+            - listitem [ref=f1e675]:
+              - link "Assistants" [ref=f1e676] [cursor=pointer]:
+                - /url: "#agents"
+            - listitem [ref=f1e677]:
+              - link "Pricing" [ref=f1e678] [cursor=pointer]:
+                - /url: "#pricing"
+        - navigation "Dashboard" [ref=f1e679]:
+          - paragraph [ref=f1e680]: Dashboard
+          - list [ref=f1e681]:
+            - listitem [ref=f1e682]:
+              - link "Conversations" [ref=f1e683] [cursor=pointer]:
+                - /url: /app/inbox
+            - listitem [ref=f1e684]:
+              - link "How it's doing" [ref=f1e685] [cursor=pointer]:
+                - /url: /app/analytics
+            - listitem [ref=f1e686]:
+              - link "Your documents" [ref=f1e687] [cursor=pointer]:
+                - /url: /app/knowledge
+            - listitem [ref=f1e688]:
+              - link "Assistants" [ref=f1e689] [cursor=pointer]:
+                - /url: /app/agents
+            - listitem [ref=f1e690]:
+              - link "Its instructions" [ref=f1e691] [cursor=pointer]:
+                - /url: /app/prompts
+      - generic [ref=f1e692]:
+        - paragraph [ref=f1e693]: Solvix · demo · sample data
+        - paragraph [ref=f1e694]: Deployed on Vercel · icons from Lucide & Iconify

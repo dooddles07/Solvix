@@ -1,0 +1,170 @@
+- generic [ref=f6e2]:
+  - complementary [ref=f6e3]:
+    - link "Solvix home" [ref=f6e5] [cursor=pointer]:
+      - /url: /
+      - generic [ref=f6e6]: solvix
+    - navigation "Console" [ref=f6e8]:
+      - link "Conversations" [ref=f6e9] [cursor=pointer]:
+        - /url: /app/inbox
+      - link "How it's doing" [ref=f6e14] [cursor=pointer]:
+        - /url: /app/analytics
+      - link "Your documents" [ref=f6e19] [cursor=pointer]:
+        - /url: /app/knowledge
+      - link "Assistants" [ref=f6e24] [cursor=pointer]:
+        - /url: /app/agents
+      - link "Its instructions" [ref=f6e29] [cursor=pointer]:
+        - /url: /app/prompts
+    - link "back to site" [ref=f6e35] [cursor=pointer]:
+      - /url: /
+  - generic [ref=f6e38]:
+    - banner [ref=f6e39]:
+      - generic [ref=f6e40]:
+        - heading "How it's doing" [level=1] [ref=f6e41]
+        - paragraph [ref=f6e42]: The last two weeks across every channel
+      - generic [ref=f6e43]:
+        - generic [ref=f6e44]:
+          - term [ref=f6e45]: waiting
+          - definition [ref=f6e46]: "3"
+        - generic [ref=f6e47]:
+          - term [ref=f6e48]: replies in
+          - definition [ref=f6e49]: 1.02s
+        - generic [ref=f6e50]: running
+    - main [ref=f6e53]:
+      - generic [ref=f6e54]:
+        - generic [ref=f6e55]:
+          - generic [ref=f6e56]:
+            - term [ref=f6e57]: Conversations · 7d
+            - definition [ref=f6e58]:
+              - generic [ref=f6e59]: 18,492
+              - generic [ref=f6e60]: ↑ 11.2%
+            - paragraph [ref=f6e61]: across four channels
+          - generic [ref=f6e62]:
+            - term [ref=f6e63]: Resolved without a human
+            - definition [ref=f6e64]:
+              - generic [ref=f6e65]: 82.4%
+              - generic [ref=f6e66]: ↑ 3.7%
+            - paragraph [ref=f6e67]: target 80%
+          - generic [ref=f6e68]:
+            - term [ref=f6e69]: First response
+            - definition [ref=f6e70]:
+              - generic [ref=f6e71]: 1.9s
+              - generic [ref=f6e72]: ↓ 41.0%
+            - paragraph [ref=f6e73]: was 6m 12s pre-Solvix
+          - generic [ref=f6e74]:
+            - term [ref=f6e75]: CSAT on AI-only threads
+            - definition [ref=f6e76]:
+              - generic [ref=f6e77]: 4.6/5
+              - generic [ref=f6e78]: ↑ 2.0%
+            - paragraph [ref=f6e79]: "human-handled: 4.7"
+        - generic [ref=f6e80]:
+          - generic [ref=f6e81]:
+            - heading "Where the messages came from" [level=2] [ref=f6e82]
+            - generic [ref=f6e83]: last 14 days
+          - generic [ref=f6e85]:
+            - generic [ref=f6e86]:
+              - generic [ref=f6e87]: Web chat
+              - generic [ref=f6e90]: Email
+              - generic [ref=f6e93]: WhatsApp
+              - generic [ref=f6e96]: Messenger
+            - generic [ref=f6e114]:
+              - generic [ref=f6e115]: "20"
+              - generic [ref=f6e116]: "21"
+              - generic [ref=f6e117]: "22"
+              - generic [ref=f6e118]: "23"
+              - generic [ref=f6e119]: "24"
+              - generic [ref=f6e120]: "25"
+              - generic [ref=f6e121]: "26"
+              - generic [ref=f6e122]: "27"
+              - generic [ref=f6e123]: "28"
+              - generic [ref=f6e124]: "29"
+              - generic [ref=f6e125]: "30"
+              - generic [ref=f6e126]: "31"
+              - generic [ref=f6e127]: "01"
+              - generic [ref=f6e128]: "02"
+        - generic [ref=f6e129]:
+          - generic [ref=f6e130]:
+            - heading "How sure the AI was" [level=2] [ref=f6e131]
+            - paragraph [ref=f6e132]: Every reply gets a score. Anything under your cut-off never reaches the customer — it goes to a person instead.
+            - generic [ref=f6e134]:
+              - generic [ref=f6e146]:
+                - generic [ref=f6e147]: "0"
+                - generic [ref=f6e148]: "10"
+                - generic [ref=f6e149]: "20"
+                - generic [ref=f6e150]: "30"
+                - generic [ref=f6e151]: "40"
+                - generic [ref=f6e152]: "50"
+                - generic [ref=f6e153]: "60"
+                - generic [ref=f6e154]: "70"
+                - generic [ref=f6e155]: "80"
+                - generic [ref=f6e156]: "90"
+              - paragraph [ref=f6e157]:
+                - generic [ref=f6e158]: below your 60% cut-off — a person takes these
+                - generic [ref=f6e160]: answered by the AI
+          - generic [ref=f6e162]:
+            - generic [ref=f6e163]:
+              - generic [ref=f6e164]:
+                - generic [ref=f6e165]: Handled without a person
+                - generic [ref=f6e166]: 82.4%
+              - paragraph [ref=f6e169]: ↑ from 71.2% two weeks ago
+            - generic [ref=f6e170]:
+              - generic [ref=f6e171]:
+                - generic [ref=f6e172]:
+                  - generic [ref=f6e173]: Typical reply time
+                  - generic [ref=f6e174]: 1.02s
+                - paragraph [ref=f6e177]: ↓ from 1.24s two weeks ago
+              - generic [ref=f6e178]:
+                - generic [ref=f6e179]:
+                  - generic [ref=f6e180]: Slowest replies
+                  - generic [ref=f6e181]: 2.9s
+                - paragraph [ref=f6e184]: ↓ from 3.9s two weeks ago
+        - generic [ref=f6e185]:
+          - heading "What people ask about" [level=2] [ref=f6e186]
+          - table [ref=f6e187]:
+            - rowgroup [ref=f6e188]:
+              - row [ref=f6e189]:
+                - columnheader "Topic" [ref=f6e190]
+                - columnheader "Share" [ref=f6e191]
+                - columnheader "Sorted by AI" [ref=f6e192]
+                - columnheader [ref=f6e193]
+            - rowgroup [ref=f6e194]:
+              - row [ref=f6e195]:
+                - cell "Order status" [ref=f6e196]
+                - cell "28.4%" [ref=f6e197]
+                - cell "97%" [ref=f6e198]
+                - cell [ref=f6e199]
+              - row [ref=f6e202]:
+                - cell "Returns & refunds" [ref=f6e203]
+                - cell "19.1%" [ref=f6e204]
+                - cell "68%" [ref=f6e205]
+                - cell [ref=f6e206]
+              - row [ref=f6e209]:
+                - cell "Subscription changes" [ref=f6e210]
+                - cell "14.4%" [ref=f6e211]
+                - cell "90%" [ref=f6e212]
+                - cell [ref=f6e213]
+              - row [ref=f6e216]:
+                - cell "Product fit / specs" [ref=f6e217]
+                - cell "12.1%" [ref=f6e218]
+                - cell "94%" [ref=f6e219]
+                - cell [ref=f6e220]
+              - row [ref=f6e223]:
+                - cell "Shipping & duty" [ref=f6e224]
+                - cell "9.8%" [ref=f6e225]
+                - cell "99%" [ref=f6e226]
+                - cell [ref=f6e227]
+              - row [ref=f6e230]:
+                - cell "Hardware faults" [ref=f6e231]
+                - cell "8.1%" [ref=f6e232]
+                - cell "41%" [ref=f6e233]
+                - cell [ref=f6e234]
+              - row [ref=f6e237]:
+                - cell "Billing disputes" [ref=f6e238]
+                - cell "5.2%" [ref=f6e239]
+                - cell "33%" [ref=f6e240]
+                - cell [ref=f6e241]
+              - row [ref=f6e244]:
+                - cell "Other" [ref=f6e245]
+                - cell "2.9%" [ref=f6e246]
+                - cell "77%" [ref=f6e247]
+                - cell [ref=f6e248]
+          - paragraph [ref=f6e251]: Billing disputes and hardware faults are the two your team still has to handle. That is deliberate — both involve money or a replacement, so a person signs them off.
