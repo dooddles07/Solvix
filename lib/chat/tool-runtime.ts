@@ -1,9 +1,21 @@
 import { TOOLS, TOOL_BY_ID } from "@/lib/seed/tools";
 
+function str(v: unknown): v is string {
+  return typeof v === "string";
+}
+
+function num(v: unknown): v is number {
+  return typeof v === "number" && Number.isFinite(v);
+}
+
 /**
  * Demo tool backends. Solvix has no real commerce system attached, so every
  * tool resolves against the seeded fixtures. The call, the arguments and the
  * latency are real; the data behind them is fixture data.
+ *
+ * `args` comes from `JSON.parse(call.function.arguments)` on the live path —
+ * model-controlled and unvalidated — so each substituted field is type-checked
+ * before use rather than trusted via `??`, which only rejects null/undefined.
  */
 export function runTool(name: string, args: Record<string, unknown>) {
   const spec = TOOL_BY_ID[name];
@@ -11,17 +23,27 @@ export function runTool(name: string, args: Record<string, unknown>) {
 
   switch (name) {
     case "get_order":
-      return { ...spec.sampleResult, order_id: args.order_id ?? "LA-48127" };
+      return { ...spec.sampleResult, order_id: str(args.order_id) ? args.order_id : "LA-48127" };
     case "search_crm":
-      return { ...spec.sampleResult, query: args.query ?? "" };
+      return { ...spec.sampleResult, query: str(args.query) ? args.query : "" };
     case "check_invoice":
-      return { ...spec.sampleResult, invoice_id: args.invoice_id ?? "INV-77310" };
+      return {
+        ...spec.sampleResult,
+        invoice_id: str(args.invoice_id) ? args.invoice_id : "INV-77310",
+      };
     case "generate_quote":
-      return { ...spec.sampleResult, sku: args.sku ?? "LMN-ARC-BLK", qty: args.qty ?? 40 };
+      return {
+        ...spec.sampleResult,
+        sku: str(args.sku) ? args.sku : "LMN-ARC-BLK",
+        qty: num(args.qty) ? args.qty : 40,
+      };
     case "create_ticket":
-      return { ...spec.sampleResult, subject: args.subject ?? "Support request" };
+      return {
+        ...spec.sampleResult,
+        subject: str(args.subject) ? args.subject : "Support request",
+      };
     case "search_docs":
-      return { ...spec.sampleResult, query: args.query ?? "" };
+      return { ...spec.sampleResult, query: str(args.query) ? args.query : "" };
     default:
       return spec.sampleResult;
   }
