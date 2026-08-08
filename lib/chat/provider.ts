@@ -33,31 +33,29 @@ export function chatStream(message: string, signal?: AbortSignal) {
   });
 
   async function produce(controller: ReadableStreamDefaultController<Uint8Array>) {
-    {
-      let committed = false;
+    let committed = false;
 
-      try {
-        await pump(liveStream(message, signal), controller, (text) => {
-          if (text.includes('"type":"token"')) committed = true;
-        });
+    try {
+      await pump(liveStream(message, signal), controller, (text) => {
+        if (text.includes('"type":"token"')) committed = true;
+      });
+      controller.close();
+    } catch (err) {
+      if (committed) {
+        const e: ChatEvent = {
+          type: "error",
+          message: err instanceof Error ? err.message : "provider failed mid-stream",
+        };
+        controller.enqueue(encodeEvent(e));
         controller.close();
-      } catch (err) {
-        if (committed) {
-          const e: ChatEvent = {
-            type: "error",
-            message: err instanceof Error ? err.message : "provider failed mid-stream",
-          };
-          controller.enqueue(encodeEvent(e));
-          controller.close();
-          return;
-        }
+        return;
+      }
 
-        // Nothing user-visible has shipped yet — quietly serve the script.
-        try {
-          await pump(scriptedStream(message, signal), controller);
-        } finally {
-          controller.close();
-        }
+      // Nothing user-visible has shipped yet — quietly serve the script.
+      try {
+        await pump(scriptedStream(message, signal), controller);
+      } finally {
+        controller.close();
       }
     }
   }
