@@ -1,10 +1,15 @@
 import { chatStream } from "@/lib/chat/provider";
 import { hasLiveProvider } from "@/lib/chat/live-stream";
+import { checkRateLimit, clientKey } from "@/lib/chat/rate-limit";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 export async function POST(req: Request) {
+  if (!checkRateLimit(clientKey(req))) {
+    return new Response("too many requests", { status: 429 });
+  }
+
   let message = "";
   try {
     const body = (await req.json()) as { message?: unknown };
